@@ -16,6 +16,7 @@ I wrote 5 job stories to get a better idea of my concept and what kind of featur
 
 
 **Job story 1**
+
 When I am looking for someone, I want to be able to find them based on the same interests as me, so that I know for sure that I have at least 1 common ground as that person
 
 **Requirement list**
@@ -27,6 +28,7 @@ When I am looking for someone, I want to be able to find them based on the same 
 *  Matching by interests
 
 **Job story 2**
+
 When I create a profile on a matching application, I want to be able to indicate my preferences, so that the application works according to my wishes.
 
 **Requirement list**
@@ -40,7 +42,9 @@ When I create a profile on a matching application, I want to be able to indicate
 *  Save preferences in database so that the changes remain applicable
 
 **Job Story 3**
+
 When I have a match, I want to be able to see my match in some kind of list, so that it can start a conversation with that person
+
 **Requirement list**
 
 *  List in which matches are kept
@@ -51,6 +55,7 @@ When I have a match, I want to be able to see my match in some kind of list, so 
 *  Give Feedback when you and someone are a match
 
 **Job Story 4**
+
 When I open the matching application, I want to be able to create an account with my own username and password and also my own preferences, so that only I can access my account.
 
 **Requirement list**
@@ -63,6 +68,7 @@ When I open the matching application, I want to be able to create an account wit
 *  Filter by preferences
 
 **Job Story 5**
+
 When there is no connection or abusive behaviour with my match, I want to be able to remove it from my profile, so that I only have matches with which i have a good connection.
 
 **Requirement list*
