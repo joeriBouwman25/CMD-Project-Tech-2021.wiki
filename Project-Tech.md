@@ -1,8 +1,6 @@
 # Week 1
 
-## Week 1:
-
-### Choosing a subject to match people on.
+## Choosing a subject to match people on.
 
 I would like to make a matching application that will connect musicians with the same taste of music so they can form a band or just have a good jam. I chose this specific idea for matching because of my interest in music. Being a guitar player myself i know how hard it can be to find other musicians with the same music taste.
 
