@@ -21,7 +21,7 @@ Om de pinda heen ga je de tweede stap of laag toevoegen, namelijk CSS. CSS is de
 
 Als laatste voeg je de harde glazuurlaag om de chocola en de pinda heen toe. De glazuur laag wordt vertegenwoordigd door Javascript die je als laatste aan je HTML en CSS toevoegt.
 
-![](RackMultipart20210426-4-1sceb0j_html_841cd3851db1d12b.jpg)
+![PE Pinda](https://alistapart.com/wp-content/uploads/2012/07/m-m.jpg?w=960)
 
 Zonder de glazuur laag is de chocola met pinda nog steeds lekker. Als je de chocola weghaalt is deze misschien wel minder lekker maar de pinda kan je nog steeds eten. Zo werkt dit ook in browsers maar dan niet met eten maar in het gebruik van de website.
 
