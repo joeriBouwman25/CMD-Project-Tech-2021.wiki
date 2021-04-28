@@ -1,15 +1,13 @@
-# Week 1
+# Project Tech
 
-## Project Tech
-
-### Choosing a subject to match people on.
+## Choosing a subject to match people on.
 
 I would like to make a matching application that will connect people with the same taste of music so they can share and discover new songs and artists. I chose this specific idea for matching because of my interest in music. It makes me happy when I discover new music, with a matching application based on music it makes it a lot easier to discover new music and artists. I would like to work with the Spotify API to add songs and make playlist with songs from your matches.
 
-#### Concept.
+### Concept.
 The main idea for my matching application is to match people based on their musical taste. In this matching application you need to fill in your musical taste and (optional) the music genre you're looking for. you can add up to four songs in your personal profile. These songs can be changed in your preferences. when searching for matches you will see the (max) four songs of other people. I've you're interested in the songs you can like that person. When the person also likes you, you will get a match with this person. your songs will be added to the personal Spotify playlist of your match and vise versa. Eventually your playlist will keep on growing when you've got more matches.  
 
-#### Making Job stories and choosing a feature to work on.
+### Making Job stories and choosing a feature to work on.
 I wrote 5 job stories to get a better idea of my concept and what kind of feature i will be making. i made a requirement list for every job story.
 
 
@@ -82,7 +80,7 @@ When there is no connection or abusive behaviour with my match, I want to be abl
 *  Warning for the person to be permanently deleted
 *  Dislike button?
 
-#### Feature.
+### Feature.
 After making the job stories it became clear to me that i want to work on the third job story:
 "When I have a match, I want to get their favorite songs merched with my favorite songs in a personal Spotify playlist , so that I can form an Spotify playlist based on my matches"
 
@@ -99,12 +97,12 @@ I've made some rough wireframes for my feature which contain the main screen (lo
 ####  Match Wireframe
 ![Match Wireframe](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/images/wireframe%20-%20match%20scherm.jpeg)
 
-## Backend
+# Backend
 
 
-## Frontend
+# Frontend
 
-### Bevindingen over Progressive enhancement
+## Bevindingen over Progressive enhancement
 
 Het web is ontworpen om zo toegankelijk mogelijk te zijn ongeacht wie of waar je bent en ongeacht het apparaat dat je gebruikt om het web te bezoeken. Progressive enhancement speelt hier een belangrijke rol in.
 
@@ -166,9 +164,9 @@ Stewart, D. (2008, 7 oktober). _The Chocolatey Layers of Progressive Enhancement
 
 Veroude, S. (2015, 18 mei). _Ontwikkelen met progressive enhancement · Fronteers_. frontjes.nl. https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
 
-### Eloquent javascript samenvattingen
+## Eloquent javascript samenvattingen
 
-#### **Hoofdstuk 4:** _ **Data Structures: Objects and Arrays** _
+### **Hoofdstuk 4:** _ **Data Structures: Objects and Arrays** _
 
 In JavaScript zijn datastructuren opgebouwd uit de volgende onderdelen: _Strings, Boleans_ en _nummers._ Veel soorten informatie hebben meer dan alleen een onderdeel nodig om te functioneren. Hiervoor gebruiken we _Objects_ waarin we waardes groeperen om zo complexere datastructuren te kunnen maken.
 
@@ -214,7 +212,7 @@ Datastructuren zijn dus opgebouwd uit stukken informatie, deze informatie is te 
 
 #
 
-#### **Hoofdstuk 13:** _ **Javascript and the browser** _
+### **Hoofdstuk 13:** _ **Javascript and the browser** _
 
 Een browser is de omgeving waarin javascript leeft en werkt.
 
@@ -244,7 +242,7 @@ Niet alle webpaginas zijn veilig, om dit te kunnen checken wordt _sandboxing_ ge
 
 Sinds eind 2000s kwamen Chrome, Safari en Firefox op als web browsers, deze browsers hadden een serieuze houding tegenover de standaarden van browsers waardoor er tegenwoordig veel minder _bugs_ en ongemakken in de browsers zitten.
 
-#### **Hoofdstuk 14:** _ **The document object model** _
+### **Hoofdstuk 14:** _ **The document object model** _
 
 Een HTML-pagina in je browser wordt door de browser opgebouwd in een model van de structuur van het document. Die structuur kan je live aanpassen wat betekend dat de browser veranderingen direct weergeeft. Deze structuur noemen we het _Document Object Model_ afgekort _DOM_.
 
