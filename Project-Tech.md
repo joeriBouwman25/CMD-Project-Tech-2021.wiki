@@ -87,3 +87,6 @@ After making the job stories it became clear to me that i want to work on the th
 I chose for this specific feature because i would like to learn how to work with the Spotify API, i also chose this job story to keep this project interested for myself. By creating playlists based on matching you can get interesting music playlist. these playlists can be shared with your matches or friends. Music is a great way to break the ice with a match and I would like to make that happen in a matching application.
 
 ###  Wireframe
+
+I've made some rough wireframes for my feature which contain the main screen (looking for matches), the login screen (for my feature I will fake this screen and will just include it for the flow of the application)and an matching screen when a match occurs.
+
