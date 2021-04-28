@@ -85,3 +85,5 @@ After making the job stories it became clear to me that i want to work on the th
 "When I have a match, I want to get their favorite songs merched with my favorite songs in a personal Spotify playlist , so that I can form an Spotify playlist based on my matches"
 
 I chose for this specific feature because i would like to learn how to work with the Spotify API, i also chose this job story to keep this project interested for myself. By creating playlists based on matching you can get interesting music playlist. these playlists can be shared with your matches or friends. Music is a great way to break the ice with a match and I would like to make that happen in a matching application.
+
+###  Wireframe
