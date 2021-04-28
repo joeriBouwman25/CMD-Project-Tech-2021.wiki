@@ -7,15 +7,15 @@ Aangezien ik het eerste deel van het project aan een feature zal werken wil ik h
 
 tot nu toe zette ik een korte omschrijving van mijn veranderingen wanneer ik commits maakte, dit blijf ik doen maar om de commits meer overzichtelijk te maken wil ik de commits in categorieën indelen. Deze categorieën zullen visueel gekenmerkt worden door een Emoji voorafgaand van het commit bericht. De indeling zal er als volgt uit zien:
 
-👷🏻‍♂️: Aanpassingen aan structuur/format
-🪲: Bug fixes
-🌟: Nieuwe features
-💥: Verwijderen
-📝: Aanpassingen van Documenten
-💅🏻: Aanpassingen aan styles (CSS)
-🦧: Random test code
-📈: Nieuwe dependencies
-📉: Verwijderen van dependencies 
+* 👷🏻‍♂️: Aanpassingen aan structuur/format
+* 🪲: Bug fixes
+* 🌟: Nieuwe features
+* 💥: Verwijderen
+* 📝: Aanpassingen van Documenten
+* 💅🏻: Aanpassingen aan styles (CSS)
+* 🦧: Random test code
+* 📈: Nieuwe dependencies
+* 📉: Verwijderen van dependencies 
 
 Aan de hand van de emoji's kan ik in een opslag zien welk deel van mijn project is aangepast, dit helpt mij zelf om het project overzichtelijk te houden en een duidelijk onderscheidt in verschillende commits te behouden.
  
