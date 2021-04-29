@@ -2,7 +2,7 @@
 * [Home](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Home)
 * [Backend](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Backend)
 * [Frontend](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Frontend)
-* [Eloquent JS] (https://github.comjoeriBouwman25/CMD-Project-Tech-2021/wiki/EloquentJS)
+* [Eloquent JS](https://github.comjoeriBouwman25/CMD-Project-Tech-2021/wiki/EloquentJS)
 
 ## Concept
 * [Ideas & Concept](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Concept)
