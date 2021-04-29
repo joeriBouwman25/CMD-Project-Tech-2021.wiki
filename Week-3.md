@@ -1,5 +1,0 @@
-# Project Tech
-
-# Backend
-
-# Frontend
