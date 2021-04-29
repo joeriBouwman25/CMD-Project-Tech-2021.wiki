@@ -1,3 +1,8 @@
+# Project Tech 2021
+* [Home](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Home)
+* [Backend](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Backend)
+* [Frontend](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Frontend)
+
 ## Concept
 * [Ideas & Concept](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Concept)
 * [Job Stories & Requirements](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Job-stories-&-Requirements)
