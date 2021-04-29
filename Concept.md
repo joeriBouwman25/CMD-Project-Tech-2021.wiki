@@ -1,1 +1,3 @@
 # Concept
+
+The main idea for my matching application is to match people based on their musical taste. In this matching application you need to fill in your musical taste and (optional) the music genre you're looking for. you can add up to four songs in your personal profile. These songs can be changed in your preferences. when searching for matches you will see the (max) three songs of other people. I've you're interested in the songs you can like that person. When the person also likes you, you will get a match with this person. your songs will be added to the personal Spotify playlist of your match and vise versa. Eventually your playlist will keep on growing when you've got more matches.
