@@ -59,3 +59,9 @@ Matuzovic, M. (2020, 28 april). _The beauty of progressive enhancement_. http://
 Stewart, D. (2008, 7 oktober). _The Chocolatey Layers of Progressive Enhancement_ [Illustratie]. Understanding progressive enhancement. https://alistapart.com/article/understandingprogressiveenhancement/
 
 Veroude, S. (2015, 18 mei). _Ontwikkelen met progressive enhancement · Fronteers_. frontjes.nl. https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
+
+#
+
+# week 2
+
+
