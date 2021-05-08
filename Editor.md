@@ -16,3 +16,7 @@ Persoonlijk vind ik het nuttig om een kleuren schema te kunnen aanpassen in een 
 Zelf gebruik ik geen speciale Fonts in mijn code editor. Dit is omdat ik zelf de meerwaarde van fonts niet inzie, de standaard Font werkt prima voor mij. Ik kan me voorstellen dat het leuk is om je editor te pimpen met leuke fonts of als je slecht ziend bent een voor jezelf makkelijk te lezen font. maar zoals net al aangegeven gaat dit niet op voor mij en gebruik ik de standaard font van VSC.
 
 ## Settings
+
+In de settings van je Text editor kan je een hoop aanpassen, bijvoorbeeld hoe ver een regel mag doorlopen voordat deze "gewrapped" wordt, of er automatisch dubbele haakjes geplaatst worden en of er automatisch wordt opgeslagen. Dit zijn enkele van vele opties om je code editor aan te passen. 
+
+In VS code kan je zowel in de settings zoeken als in de speciaal voor jouw editor gemaakte _settings.json_ file dingen aanpassen. 
