@@ -1,6 +1,25 @@
 # CommandLine
 
 Net zoals je een text editor veel gebruikt, breng je ook veel tijd door in de Commandline. Het is dan ook prettig als de commandline een fijne plek is om in te werken, aangepast aan je eigen voorkeuren. Een aantal dingen die je kan aanpassen in je command line is kleur gebruik in de tekst, lettertype, achtergrond foto's/kleur, aliases (hier zo meer over) en de gebruikersnaam.
+Een deel hier van is in de instellingen van de CLI zelf in te voeren, voor meer persoonlijke instellingen moet je code schrijven in e
+je _.zshrc file_. Dit heb ik moeten doen om mijn PROMPT (gebruikersnaam) en aliases te kunnen instellen. De code van mijn .zshrc file ziet er als volgt uit:
+
+``` 
+#username
+PROMPT='%*:%F{green}%~%f %F{magenta}%f% 🦧 '
+
+# navigation aliases
+alias tech="cd ~/documents/tech/cmd-project-tech-2021"
+
+# This loads nvm
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  
+
+# This loads nvm bash_completion
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+```
+
+
 
 #### Tekst Kleur
 Mijn eigen command line heb ik zo ingesteld dat de tekst kleur in pastel geel is omdat ik deze zachte kleur prettig vind lezen. Dik gedrukte tekst is paars van kleur en als ik focus op text zal dit licht rood kleuren. deze kleuren heb ik gekozen omdat ze in contrast staan met het pastel geel en hierdoor duidelijk worden weergegeven. 
@@ -30,4 +49,4 @@ zo kun je aliases nog op veel meer manieren inzetten om je werk makkelijker te m
 
 Mijn commandline ziet er nu als volgt uit 
 
-<img src="" width=250>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/screenshot%20CLI.png" width=700>
