@@ -29,7 +29,7 @@ img
 Na aanleiding van de feedback in de frontend les van Stein (zie _feedback_) heb ik mijn LoFi Schetsen toch HiFi uitgewerkt om zo een concreet beeld te hebben van wat ik aan CSS moet schrijven.
 de HiFi schetsen zien er als volgt uit:
 
-###HiFi schetsen
+### HiFi schetsen
 
 <img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/home%404x-100.jpg" width=300>
 <img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/matches%404x-100.jpg" width=300>
