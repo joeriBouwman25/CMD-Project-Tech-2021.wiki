@@ -2,77 +2,82 @@
 
 I wrote 5 job stories to get a better idea of my concept and what kind of feature i will be making. i made a requirement list for every job story.
 
+Ik heb 5 Job stories geschreven om een beter idee van mijn concept te krijgen en er achter te komen wat voor feature ik wil gaan uitwerken. Voor elke Job Story heb ik een requirement list opgesteld.
 
 **Job story 1**
 
 When I am looking for someone, I want to be able to find them based on the music I like, so that when i've got a match with a person we can make the same music.
 
+Wanneer ik een gebruiker zoek, wil ik de mogelijkheid hebben om deze te vinden op basis van de muziek die ik leuk vind, zodat wanneer ik een match heb met deze persoon we het over dezelfde muziek kunnen hebben.
+
 **Requirement list**
 
-*  Ability to enter my own musical interests
-*  ability to Filter interests
-*  “genres” of interests
-*  Search function
-*  Matching by interests
+*  Mogelijkheid om mijn eigen muzikale interesses in te voeren
+*  Mogelijkheid om op genres te filteren
+*  Zoek functie
+*  matchen op interesses
 * Spotify API
 
 **Job story 2**
 
-When I create a profile on a matching application, I want to be able to indicate my preferences, so that the application works according to my wishes.
+wanneer ik een profiel aanmaak op mijn matching applicatie, wil ik de mogelijkheid hebben om mijn voorkeuren aan te geven, zodat de applicatie naar mijn persoonlijke wensen werkt.
 
 **Requirement list**
 
-*  Ability to adjust settings
-*  Changing the layout
-*  Changing the language
-*  Changing theme colors
-*  Privacy preferences?
-*  Preference can indicate which age will be matched
-*  Save preferences in database so that the changes remain applicable
-* Changing personal Spotify songs
+*  Mogelijkheid om instellingen te veranderen
+*  De Layout van de App kunnen aanpassen
+*  De taal kunnen aanpassen
+*  De thema kleuren kunnen aanpassen
+*  Privacy voorkeuren kunnen aangeven
+*  Leeftijd waarop je wilt matchen kunnen aangeven
+*  Voorkeuren in database opslaan zodat deze ongewijzigd blijven
+*  Je favoriete nummers kunnen aanpassen
 
 **Job Story 3**
 
-When I have a match, I want to get their favorite songs merched with my favorite songs in a personal Spotify playlist , so that I can form an Spotify playlist based on my matches
+Wanneer ik een match heb, wil ik zijn of haar favoriete nummers toegevoegd krijgen aan mijn persoonlijke Spotify Playlist, zodat ik nieuwe muziek kan ontdekken in een playlist die blijft groeien afhankelijk van mijn matches.
 
 **Requirement list**
 
-*  List in which matches are kept
-*  Favorites button for favorite matches
+*  Lijst waarin matches worden bijgehouden
 *  Spotify Account
-*  Possibility to make a match
-*  Save matches in database
-*  Give Feedback when you and someone are a match
+*  Mogelijkheid om een match te maken
+*  Matches opslaan in database
+*  Melding krijgen wanneer je een match hebt
 *  Spotify API
-*  Option to safe songs in playlist
-*  Option to listen to songs
+*  Mogelijkheid om losse nummers in playlist op te slaan?
+*  Mogelijkheid om nummers te beluisteren
+*  Nummers die al in mijn lijst staan niet nogmaals toevoegen
 
 **Job Story 4**
 
-When I open the matching application, I want to be able to create an account with my own username and password and also my own preferences, so that only I can access my account.
+Wanneer ik mijn App open, wil ik de mogelijkheid hebben om een account te creëren met mijn eigen gebruikersnaam, wachtwoord en voorkeuren, zodat alleen ik toegang heb tot mijn persoonlijke account.
 
 **Requirement list**
 
-*  Login screen
-*  Username that is stored in database for verification
-*  Secure password that is stored in database
-*  Indicate preferences in the registration process
+*  Login scherm
+*  Gebruikersnaam die in database wordt opgeslagen
+*  Beveiligd wachtwoord die in database wordt opgeslagen
+*  Voorkeuren kunnen aangeven in het aanmeld proces
 *  .env file
-*  Filter by preferences
+*  Aan de hand van voorkeuren kunnen filteren
 
 **Job Story 5**
 
-When there is no connection or abusive behaviour with my match, I want to be able to remove it from my profile, so that I only have matches with which i have a good connection.
+Wanneer ik geen connectie met mijn match heb of er ongewenst gedrag plaatsvind, wil ik de mogelijkheid hebben om de match te verwijderen, Zodat ik alleen matches overhoudt waar ik een klik mee heb.
+
 
 **Requirement list*
 
-*  Ability to remove matches from database
-*  If the match has been deleted it should not be possible to match with that person again
-*  List of matches
-*  Warning for the person to be permanently deleted
-*  Dislike button?
+*  mogelijkheid om matches uit database te verwijderen
+*  Nadat de match is verwijderd mag deze niet terug komen in ongematchede gebruikers
+*  Lijst met matches
+*  Waarschuwing of ik de match wel echt wil verwijderen
+*  Dislike knop
+*  spotify nummers uit lijst verwijderen als match wordt verwijderd
 
-After making the job stories it became clear to me that i want to work on the third job story:
-"When I have a match, I want to get their favorite songs merched with my favorite songs in a personal Spotify playlist , so that I can form an Spotify playlist based on my matches"
+Na het maken van de Job sorties werd het me duidelijk dat ik aan de derde Job Story wil werken, namelijk:
 
-I chose for this specific feature because i would like to learn how to work with the Spotify API, i also chose this job story to keep this project interested for myself. By creating playlists based on matching you can get interesting music playlist. these playlists can be shared with your matches or friends. Music is a great way to break the ice with a match and I would like to make that happen in a matching application.
+_Wanneer ik een match heb, wil ik zijn of haar favoriete nummers toegevoegd krijgen aan mijn persoonlijke Spotify Playlist, zodat ik nieuwe muziek kan ontdekken in een playlist die blijft groeien afhankelijk van mijn matches._
+
+Ik heb voor deze feature gekozen omdat ik het gaaf vind om een steeds grotere playlist te zien groeien, ook wil ik graag leren werken met de Spotify API (mits hier tijd voor is). Daarnaast is muziek een grote hobby van mij, om dit project interessant te houden lijkt het me interessanter om met de nummers en matches aan de slag te gaan dan wanneer ik een log in feature zou gaan maken. 
