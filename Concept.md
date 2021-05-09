@@ -1,4 +1,4 @@
-# Concept
+# My Music Match
 
 Het idee voor mijn matching applicatie is om mensen te matchen op basis van hun muzieksmaak en nummers die ze leuk vinden. In deze applicatie geef je muziek smaak op aan de hand van een aantal genres waar je graag naar luistert, daarnaast geef je ook je (max) drie favorite nummers op in je persoonlijke profiel. De naam van deze applicatie wordt: _My Music Match_
 
