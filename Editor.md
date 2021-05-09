@@ -35,7 +35,7 @@ In VScode is het ook mogelijk om verschillende extensies te installeren, deze ex
 
 #### Code zonder extensie:
 
-<img src="" width=250>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/screenshot%20vsc.png" width=700>
 
 #### Code met Extensie
 
