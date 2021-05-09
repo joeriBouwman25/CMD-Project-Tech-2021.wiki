@@ -5,11 +5,11 @@ Omdat ik de applicatie wil laten samen werken met Spotify ben ik vooral uitgegaa
 ## Eerste LoFi Schetsen
 
 **1**
-<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/Wireframe%20-%20login%20scherm.jpeg" width=300>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/Wireframe%20-%20login%20scherm.jpeg" width=300>
 **2**
-<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/Wireframe%20-%20main%20scherm.jpeg" width=300>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/Wireframe%20-%20main%20scherm.jpeg" width=300>
 **3**
-<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wireframe%20-%20match%20scherm.jpeg" width=300>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/wireframe%20-%20match%20scherm.jpeg" width=300>
 
 _1. Login Scherm_
 
