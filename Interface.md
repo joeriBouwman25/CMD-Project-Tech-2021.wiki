@@ -31,6 +31,6 @@ de HiFi schetsen zien er als volgt uit:
 
 ###HiFi schetsen
 
-<img src="" width=300>
-<img src="" width=300>
-<img src="" width=300>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/home%404x-100.jpg" width=300>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/matches%404x-100.jpg" width=300>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/musicList%404x-100.jpg" width=300>
