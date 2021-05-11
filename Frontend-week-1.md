@@ -23,11 +23,11 @@ Als laatste voeg je de harde glazuurlaag om de chocola en de pinda heen toe. De 
 Zonder de glazuur laag is de chocola met pinda nog steeds lekker. Als je de chocola weghaalt is deze misschien wel minder lekker maar de pinda kan je nog steeds eten. Zo werkt dit ook in browsers maar dan niet met eten maar in het gebruik van de website.
 
 Hoe pas je Progressive Enhancement nou toe in je eigen website? Je kan progressive enhancement in je eigen website toepassen met een aantal technieken. Een hiervan is de zogenoemde &quot;_cutting the mustard&quot;_ techniek waarbij je eerst een basis maakt van HTML en minimale CSS. Vervolgens ga je kijken of er een verouderde of moderne browser wordt gebruikt door de gebruiker. Dit doen we met feature detect zoals opgeschreven in de volgende code:
-
+```
 if (&#39;querySelector&#39; in document) {
  // enhance the application
 }
-
+```
 De code checkt of je op een verouderde of moderne browser werkt, wanneer je browser verouderd is zal alleen de HTML en CSS ingeladen worden, je krijgt als gebruiker dus een basis ervaring. Wanneer je browser wel voldoet aan de test zal de javascript ingeladen worden en wordt de class
 
 &quot;enhanced&quot; aan de HTML tag toegevoegd. Door deze class toe te voegen zal alle CSS met deze class ingeladen worden. Alle actie waar javascript voor vereist is zal binnen de &quot;enhanced&quot; class gemaakt moeten worden.
