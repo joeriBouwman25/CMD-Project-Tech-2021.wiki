@@ -1,14 +1,14 @@
 ## Inhoudsopgave
-  * [Week1: Bevindingen over Progressive Enhancement](#-Week1:-bevindingen-over-Progressive-Enhancement)
-  * [Week2: Codeplan](#-Week2:-Codeplan)
-  * [Week3: Scope & Context](#-Week3:-Scope-&-Context)
+  * [Week 1: Bevindingen over Progressive Enhancement](#-Week-1:-Bevindingen-over-Progressive-Enhancement)
+  * [Week 2: Codeplan](#-Week-2:-Codeplan)
+  * [Week 3: Scope & Context](#-Week-3:-Scope-&-Context)
       - [Scope](##-Scope)
       - [Context](##-Context)
-  * [Week4: Hoisting & Closure](#Week4:-Hoisting-&-Closure)
+  * [Week 4: Hoisting & Closure](#Week-4:-Hoisting-&-Closure)
       - [Hoisting](##-Hoisting)
       - [Closure](##-Closure)
  
-# Week1: Bevindingen over Progressive Enhancement
+# Week 1: Bevindingen over Progressive Enhancement
 
 Het web is ontworpen om zo toegankelijk mogelijk te zijn ongeacht wie of waar je bent en ongeacht het apparaat dat je gebruikt om het web te bezoeken. Progressive enhancement speelt hier een belangrijke rol in.
 
@@ -70,29 +70,29 @@ Stewart, D. (2008, 7 oktober). _The Chocolatey Layers of Progressive Enhancement
 
 Veroude, S. (2015, 18 mei). _Ontwikkelen met progressive enhancement · Fronteers_. frontjes.nl. https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
 
-# Week2: Codeplan
+# Week 2: Codeplan
 
 Ik heb een codeplan opgesteld voor mijn _main.hbs_ pagina. Op deze pagina verschijnen gebruikers die je kan liken of disliken om zo mogelijk een match te krijgen. Ik wil progressive enhancement toepassen op de feature om muziek af te spelen.
 
-## Stap 1: Alleen HTML
+### Stap 1: Alleen HTML
 
 in deze schets geef ik weer hoe de main pagina er uit zal zien met alleen html, het klopt dat dit lelijk is maar alle content die nodig staat op de pagina waardoor deze nog steeds bruikbaar is. Ik zal nog moeten uitvinden of het mogelijk is om met alleen helm doormiddel van een button muziek af te kunnen spelen of dat hier een _<audio>_ tag voor nodig is.
 
 <img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/codeplan%20html.jpeg" width="400">
 
-## Stap 2: HTML + CSS
+### Stap 2: HTML + CSS
 
 In deze schets geef ik aan hoe de elementen gepositioneerd worden en welke belangrijkste CSS waardes worden toe gevoegd, zoals _flex_ en _width/height_.
 
 <img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/codeplan%20css.jpeg" width="400">
 
-## Stap 3: HTML + CSS + JS
+### Stap 3: HTML + CSS + JS
 
 <img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/codeplan%20js.jpeg" width="400">
 
 In deze schets laat ik zien wat de Javascript toevoegt aan de pagina en zo voor de gebruiker optimaal zal werken.
 
-# Week3: Scope & Context
+# Week 3: Scope & Context
 
 ## Scope
 
@@ -160,6 +160,8 @@ Console.log(voorbeeld)                           // d
 Stel nou dat ik in plaats van *let*, *var* had gebruikt dan had de tweede console.log() *function scope* geprint omdat de *var* in de functie wordt overschreven. Dit maakt *var*, wat de oude manier van definiëren is, de zwakste optie van de drie waarbij het snelst errors kunnen optreden.
 
 Het verschil tussen local en global scope is dus dat local alleen binnen de { } van zijn functie of block kan worden gebruikt en global overal in de code en binnen functies overschreven kan worden. Afhankelijk of je Let, Const of Var gebruikt kunnen gedefinieerde variabele wel of niet worden overschreven.
+
+## Context
 
 
 ### Bronnen
