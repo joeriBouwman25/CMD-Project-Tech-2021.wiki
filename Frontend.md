@@ -163,11 +163,63 @@ Het verschil tussen local en global scope is dus dat local alleen binnen de { } 
 
 ## Context
 
+Waar Scope gebaseerd is op functions is context juist gebaseerd op Objects. Zoals hierboven al uitgelegd kan een variabele verschillende scopes hebben. We gaan nu kijken naar Context,
+
+Context heeft altijd de waarde van het woord *"this"*. De waarde van *this* wordt bepaald door waar het wordt aangeroepen.
+
+Als *this* global wordt aangeroepen zal het volledige *window object* worden teruggegeven, wat er als volgt uit ziet:
+
+Img src="" width:250>
+
+Je krijgt een lang en complex object terug die de window beschrijft. Maar wat nou als we this ergens anders dan global aanroepen? Als we this binnen de context van een object aanroepen zal het object teruggegeven worden zoals in het volgende voorbeeld:
+```
+const contextObject ={
+   newObject (){
+      return this;
+   },
+   tweedeObject (){
+      return "ik ben de tweede key"
+   }
+}
+Object.newObject()
+```
+We creëren dus een nieuw object die we *contextObject* noemen, als we de method *newObject* aanroepen wordt het *contextObject* teruggegeven net zoals we de gehele window opvroegen.
+
+Als we this dus in de context van een object aanroepen wordt het hele object teruggegeven
+
+In javascript gebruiken we classes die delen van een object aangeven die dezelfde properties hebben ook al zijn de waardes van die properties verschillend. Bijvoorbeeld een *telefoon* object. Elke telefoon heeft een scherm, besturingssysteem en afmetingen maar deze kunnen wel van elkaar verschillen.
+
+In het volgende voorbeeld wordt this in de context van een van de delen van *contextObject* aangeroepen:
+```
+Class contextObject {
+   Constructor(apple, ios) {
+      This.apple = brand;
+      This.ios = operator;
+   }
+   whichPhone() {
+      return this;
+   }
+   secondInstance() {
+      return "nothing happening here"
+   }
+}
+Let contextObject = new contextObject('samsung', 'android');
+
+contextObject.whichPhone();        
+
+//returns => contextObject{ brand: 'samsung', operator: 'android' }
+```
+Je ziet dus in dit voorbeeld dat alleen het deel *whichPhone()* omdat alleen deze specifieke instance wordt aangeroepen in *contextObject *ongeacht hoeveel instances dit object heeft.
+
+Context gaat dus over objecten en wordt door middel van het kernwoord *this *ingezet. *This* heeft dus altijd de context van het Object waar binnen het wordt aangeroepen of het deel van de het object waarbinnen het wordt aangeroepen.
 
 ### Bronnen
 
 Engel, D. (2019, 11 juni). *Scope vs. Context in JavaScript - Better Programming*. Medium. https://betterprogramming.pub/scope-vs-context-in-javascript-b31818f58558
 
+Morr, R. (2016, 14 november). Understanding Scope And Context In JavaScript. Modern Web. https://modernweb.com/understanding-scope-and-context-in-javascript/
+
 Tsai, M. (2018, 27 november). *JavaScript: Introduction to Scope (function scope, block scope)*. DEV Community. https://dev.to/sandy8111112004/javascript-introduction-to-scope-function-scope-block-scope-d11
 
 Tsai, M. (2021, 22 februari). *JavaScript: var, let, const*. DEV Community. https://dev.to/sandy8111112004/javascript-var-let-const-41he
+
