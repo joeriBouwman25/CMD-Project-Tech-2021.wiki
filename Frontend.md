@@ -1,6 +1,6 @@
 ## Inhoudsopgave
   * [Week 1: Bevindingen over Progressive Enhancement](#-Week-1:-Bevindingen-over-Progressive-Enhancement)
-  * [[Week 2: Codeplan]](#-Week-2:-Codeplan)
+  * [Week 2: Codeplan](#-Week-2:-Codeplan)
   * [Week 3: Scope & Context](#-Week-3:-Scope-&-Context)
       - [Scope](##-Scope)
       - [Context](##-Context)
