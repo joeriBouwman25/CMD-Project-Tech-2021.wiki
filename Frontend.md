@@ -169,7 +169,7 @@ Context heeft altijd de waarde van het woord *"this"*. De waarde van *this* w
 
 Als *this* global wordt aangeroepen zal het volledige *window object* worden teruggegeven, wat er als volgt uit ziet:
 
-Img src="" width:250>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/window%20object.png" width=600>
 
 Je krijgt een lang en complex object terug die de window beschrijft. Maar wat nou als we this ergens anders dan global aanroepen? Als we this binnen de context van een object aanroepen zal het object teruggegeven worden zoals in het volgende voorbeeld:
 ```
