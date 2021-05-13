@@ -1,10 +1,10 @@
 ## Inhoudsopgave
-  * [Week 1: Bevindingen over Progressive Enhancement](#-Week-1:-Bevindingen-over-Progressive-Enhancement)
-  * [Week 2: Codeplan](#-Week-2:-Codeplan)
-  * [Week 3: Scope & Context](#-Week-3:-Scope-&-Context)
+  1. [Week 1: Bevindingen over Progressive Enhancement](#-Week-1:-Bevindingen-over-Progressive-Enhancement)
+  2. [Week 2: Codeplan](#-Week-2:-Codeplan)
+  3. [Week 3: Scope & Context](#-Week-3:-Scope-&-Context)
       - [Scope](##-Scope)
       - [Context](##-Context)
-  * [Week 4: Hoisting & Closure](#Week-4:-Hoisting-&-Closure)
+  4. [Week 4: Hoisting & Closure](#Week-4:-Hoisting-&-Closure)
       - [Hoisting](##-Hoisting)
       - [Closure](##-Closure)
  
@@ -223,3 +223,83 @@ Tsai, M. (2018, 27 november). *JavaScript: Introduction to Scope (function scop
 
 Tsai, M. (2021, 22 februari). *JavaScript: var, let, const*. DEV Community. https://dev.to/sandy8111112004/javascript-var-let-const-41he
 
+# Week 4: Hoisting & Closure
+
+## Hoisting
+
+In javascript kan een element gebruikt worden voor deze gedeclareerd is. Dit komt door het javascript principe *Hoisting*. Hoisting is standaard gedrag van javascript waarbij alle variabele die gedeclareerd worden automatisch bovenaan in de scope gezet worden. (Dit kan zowel global, local of block zijn)
+
+De volgende twee stukjes code zijn een voorbeeld van Hoisting
+
+**Voorbeeld 1:**
+```
+x = 5;              // Definieer x als 5
+
+console.log(x)      // print 5
+
+var x;              // Declareer x
+```
+**Voorbeeld 2:**
+```
+var x;              // Declareer x
+x = 5;              // Definieer x als 5
+
+console.log(x)      // print 5
+```
+Je ziet dat beide stukjes code dezelfde waarde geven in de console.log. Dit komt door Hoisting. Zoals ik net al zei is Hoisiting standaard gedrag van javascript waarin gedeclareerde variabelen boven aan in hun scope gezet worden. Bij voorbeeld 1 wordt "*var x;" * (de regel waar de var wordt gedeclareerd) dus boven aan in de scope gezet waardoor je de volgende code krijgt:
+
+**Voorbeeld 1 na Hoisting**
+```
+var x;             // Declareer x\
+x = 5;             // Definieer x als 5
+
+console.log(x)     // print 5
+```
+Als je goed oplet zie je dat voorbeeld 1 nu hetzelfde als voorbeeld 2 gestructureerd is. Door Hoisting krijg je dus bij beide voorbeelden dezelfde uitkomst.
+
+Hoisting is niet van toepassing op variabele die al geïnitialiseerd zijn maar alleen op gedeclareerde variabele. De volgende twee voorbeelden zullen een verschillend resultaat geven.
+
+**Voorbeeld 1**
+```
+Var x = "voorbeeld1";
+Var y = "voorbeeld2";
+
+Console.log(x + "en " + y)        // print voorbeeld1 en voorbeeld 2
+```
+**Voorbeeld 2**
+```
+Var x = "voorbeeld 1";
+
+Console.log(x + "en " + y)        // print voorbeeld1 en undefined
+
+Var y = "voorbeeld2"
+```
+Voorbeeld 2 geeft undefined terug voor *var y* dit komt omdat hoisting dus alleen op toepassing is van declaraties en niet op initialisatie's. Wat er gebeurt in voorbeeld 2 is dat alleen een deel van *var y = 7; *bovenaan in de scope wordt gezet, namelijk *var y*, omdat dit het stuk is dat wordt gedeclareerd. 
+
+*Var y* wordt dus naar boven gehoist. Hetgeïnitialiseerde deel (*= 7*) blijft beneden in de scope waardoor *var y* wordt gedeclareerd voor deze wordt gebruikt maar niet wordt geïnitialiseerd voor deze wordt gebruikt.
+
+In de bovenstaande voorbeelden gebruik ik *var* om mijn variabele mee te declareren. Hoisting werkt weer net wat anders voor de keywords *let* en *const*
+
+Bij *let* en *const* worden de variabele ook door het principe van hoisting boven in het block gezet maar deze worden nog niet geïnitialiseerd. Dit houdt in dat de code weet dat de variabele er staat maar nog niet gebruikt kan worden tot deze is gedeclareerd. 
+
+Bij *let* zal je een *ReferenceError* krijgen wanneer je de variabele gebruikt voor deze is gedeclareerd. 
+```
+X= 5;
+Let x;
+
+Console.log(x)  // print    referenceError: cannot acces uninitialized variable
+```
+Wanneer je *const* gebruikt voor deze gedeclareerd is zal je een *SyntaxError* krijgen en de code zal überhaupt niet uitgevoerd worden.
+```
+X = 5
+Const x;
+
+Console.log(x) // print 
+```
+In de console zal niks geprint worden omdat de code niet uitvoerbaar is.
+
+Hoisting is dus een standaard principe van javascript die ervoor zorgt dat variabele die gedeclareerd worden nadat ze zijn geïnitialiseerd bovenaan de scope worden gezet zodat deze gebruikt kunnen worden door javascript. Om bugs en errors tegen te gaan is het handig om jezelf aan te leren variabele altijd boven aan in de scope te declareren.
+
+### Bronnen
+
+JavaScript Hoisting. (z.d.). W3schools.Com. Geraadpleegd op 13 mei 2021, van https://www.w3schools.com/js/js_hoisting.asp
