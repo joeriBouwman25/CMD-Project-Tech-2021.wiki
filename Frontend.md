@@ -300,6 +300,141 @@ In de console zal niks geprint worden omdat de code niet uitvoerbaar is.
 
 Hoisting is dus een standaard principe van javascript die ervoor zorgt dat variabele die gedeclareerd worden nadat ze zijn geïnitialiseerd bovenaan de scope worden gezet zodat deze gebruikt kunnen worden door javascript. Om bugs en errors tegen te gaan is het handig om jezelf aan te leren variabele altijd boven aan in de scope te declareren.
 
+
+# Closures
+
+Closure maakt het mogelijk om in een functie prive variabele te hebben die wordt beschermd door de scope van de functie. Om de term zo plat mogelijk te slaan is closure een onderdeel van javascript waarbij de binnenste functie de variabele van de buitenste functie kan benaderen. Ofwel een *scope chain.*
+
+Closure heeft drie scope chains:
+
+-       Hij kan zijn eigen scope benaderen dus binnen zijn eigen *{ }*
+
+-       Hij kan de variabele van de buitenste functies benaderen
+
+-       Hij kan global variabele benaderen
+
+Ik wil closure verduidelijken aan de hand van het volgende voorbeeld:
+```
+function buiten() {   
+   var b = 10;
+   function binnen() {
+      var a = 20;
+      console.log(a+b);
+   }
+   return binnen;
+}
+
+var x = buiten()
+```
+In het voorbeeld heb je twee functies de *function buiten* is de buitenste functie en initialiseerd var b als 10. Binnen *function buiten()* zit *function binnen()* genest en tot slot wordt *binnen* gereturned
+
+De tweede functie in het voorbeeld is *function binnen()* die in de buitenste functie genest zit. *Function binnen()* initialiseerd var a als 20 en roept de console.log aan om a+b te printen. De binnen functie roept dus zijn eigen var a aan. Op de regel van return wordt functie binnen als object teruggeven en niet uit gevoerd omdat er geen () worden gebruikt. Var x is dus functie binnen. Wanneer x() wordt geschreven zal de binnen functie uitgevoerd worden.
+
+Wat belangrijk is dat de variabele alleen bestaan wanneer de functies worden aangeroepen, dus zodra *function buiten*() bezig is bestaat *var b*. zodra de functie klaar is met zijn taken stopt *var b* te bestaan totdat de functie opnieuw wordt aangeroepen en dit kleine proces opnieuw begint. Dit principe is belangrijk om te snappen, voordat we aan closures beginnen. Als we het voorbeeld van hierboven nu uitbreiden zal het principe duidelijker worden:
+```
+function buiten() {
+   
+   var b = 10;**
+   function binnen() {
+      var a = 20;
+      console.log(a+b);
+   }
+   return binnen;
+}
+
+var X = buiten();
+var Y = buiten();
+
+X(); // X() eerste keer aangeroepen
+X(); // X() tweede keer aangeroepen
+Y(); // Y() eerste keer aangeroepen
+```
+Zoals net al gezegd, als we x() en y() aanroepen voeren we eigenlijk functie binnen() uit. Hier is wat er dan gebeurt:
+
+-       Variabele *a* wordt gemaakt en wordt geinitialiseerd als 20
+
+-       Console.log(a+b) gaat opzoek naar a en b.
+
+-       B staat in de buitenste functie die al is afgelopen, b bestaat dus niet meer in de buitenste functie. Javascript pakt dit op door middel van closures.
+
+Doordat javascript gebruik maakt van closures kan de binnenste functie variabele benaderen van de buitenste functies (enclosing functions). De binnenste functie bewaard de scope chain van de enclosing functies wanneer de enclosing function uitgevoerd wordt, in dit geval onze *buiten()* functie.
+
+Op deze manier kunnen de variabele in de enclosing functions dus benaderd worden.
+
+Als we dan terug gaan naar ons voorbeeld heeft de binnenste functie de waarde van var b bewaard toen functie *buiten()*werd uitgevoerd en b=10 bleef bewaren (closure it)
+
+De functie refereert nu a zijn scope chain en ziet dat b bewaard is in zijn scope chain, javascript kan nu dus *console.log(a+b)* uitvoeren omdat hij zowel de waarde van *a* als *b* kent.
+
+Closures zijn handig bij het instellen van een counter in je code, we gaan weer uit van ons voorbeeld en passen die iets aan om verder te demonstreren hoe closure werkt.
+```
+function buiten() {
+
+   var b = 10;
+   function binnen() {
+      var a = 20;
+      console.log("a= "+ a + "b= " + b);
+      a++;
+      b++;
+   }
+   return binnen;
+}
+
+var X = outer();
+var Y = outer();
+
+X();  //print  a=20 b=10
+X(); // print  a=20 b=11
+Y(); // print  a=20 b=10
+```
+Je ziet dat de waarde van a steeds 20 blijft ondanks dat we aangeven dat a++ moet.  De waarde van b gaat wel ++ elke keer dat we de functie als x aanroepen.
+
+Dit komt omdat als we het voorbeeld opdelen het volgende gebeurt:
+
+1^e^ keer aangeroepen: 
+
+-       var b wordt in de buitenste functie aangemaakt en gedefinieerd als 10. 
+
+-       Binnenste functie wordt uitgevoerd en haalt var b op uit de closure van de scope chain. 
+
+-       Var a wordt aangemaakt en gedefinieerd als 20. 
+
+-       Console.log print: // a= 20 b=10
+
+-       a++ en b++
+
+2^e^ keer aangeroepen: 
+
+-       var b wordt in de buitenste functie aangemaakt en gedefinieerd als 10. 
+
+-       Binnenste functie wordt uitgevoerd en haalt var b op uit de closure van de scope chain, var b is nu 11 omdat de waarde bij de eerste keer ++ ging. 
+
+-       Var a wordt aangemaakt en gedefinieerd als 20, doordat var niet in een closure zit heeft de ++ geen effect wanneer deze een tweede keer wordt aangeroepen en blijft dus 20.
+
+-       Console.log print // a=20 b=11
+
+-       a++ en b++
+
+3e keer wordt functie buiten aangeroepen via y (de eerste keer dus via deze variabele):
+
+-       Var b wordt in de buitenste functie aangemaakt en gedefinieerd als 10. 
+
+-       Binnenste functie wordt uitgevoerd en haalt var b op uit de closure van de scope chain
+
+-       Var a wordt aangemaakt en gedefinieerd als 20
+
+-       Console.log print // a=20 b=10
+
+-       a++ en b++
+
+closure is een principe die lastig te begrijpen kan zijn, het belangrijkste om te onthouden is dat variabele in een functie alleen bestaan als de functie wordt uitgevoerd. Wanneer je een functie binnen een andere functie hebt kan de binnenste functie doormiddel van scope chain de variabele in de buitenste functie benaderen. Javascript heeft namelijk deze variabele enclosed in de scope chain. Met andere woorden de variabele is veilig gesteld in de scope chained en niet vernietigd toen de buitenste functie afgelopen was.
+
+
 ### Bronnen
 
-JavaScript Hoisting. (z.d.). W3schools.Com. Geraadpleegd op 13 mei 2021, van https://www.w3schools.com/js/js_hoisting.asp
+*JavaScript Function Closures*. (z.d.). W3schools.Com. Geraadpleegd op 13 mei 2021, van https://www.w3schools.com/js/js_function_closures.asp
+
+*JavaScript Hoisting*. (z.d.). W3schools.Com. Geraadpleegd op 13 mei 2021, van https://www.w3schools.com/js/js_hoisting.asp
+
+Pavlutin, D. (2021, 25 maart). *A Simple Explanation of JavaScript Closures*. Dmitri Pavlutin Blog. https://dmitripavlutin.com/simple-explanation-of-javascript-closures/
+
+Ram, P. (2019, 29 augustus). *A simple guide to help you understand closures in JavaScript*. Medium. https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4
