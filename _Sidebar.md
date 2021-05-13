@@ -1,8 +1,7 @@
 # Project Tech 2021
 * [Home](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Home)
 * [Backend](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Backend)
-* [Frontend Week 1](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Frontend-week-1)
-* [Frontend Week 2](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Frontend-week-2)
+* [Frontend](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Frontend)
 * [Eloquent JS](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/EloquentJS)
 
 ## Concept
