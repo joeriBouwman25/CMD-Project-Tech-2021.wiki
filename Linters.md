@@ -28,6 +28,7 @@ module.exports = {
 ```
 
 Ik gebruik de instellingen van de wesbos npm package en heb zelf de tabwidth nog aangepast.
+het object bevat de key ```/prettier/prettier``` zodat de linter samenwerkt met de prettier package wat een formatter is. als het ware overschrijf ik de formatter instellingen in mijn linter instellingen.
 
 in mijn settings file heb ik met de volgende regel aangegeven dat de linter elke keer moet werken als ik de pagina op sla:
 ```
