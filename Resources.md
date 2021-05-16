@@ -1,6 +1,5 @@
 # Bronnen
 
-De volgende bronnen zijn gebruikt bij het maken van dit project
 
 BVictorB. (2020, 4 juni). *BVictorB/cmd-dating-app*. GitHub. https://github.com/BVictorB/cmd-dating-app
 
