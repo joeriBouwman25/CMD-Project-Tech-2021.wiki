@@ -5,6 +5,7 @@
 * [Eloquent JS](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/EloquentJS)
 
 ## Concept
+* [Competitor Analysis](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Competitor-Analysis)
 * [Ideas & Concept](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Concept)
 * [Job Stories & Requirements](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Job-stories-&-Requirements)
 * [Interface](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Interface)
