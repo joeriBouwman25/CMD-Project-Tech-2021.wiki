@@ -20,6 +20,10 @@ Omdat ik mijn applicatie met Spotify wil laten werken heb ik ook gekeken naar de
 
 https://developer.spotify.com/documentation/general/design-and-branding/ 
 
+De Spotify app op de computer ziet er als volgt uit:
+
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/spotify.png" width=600>
+
 #### Kleur gebruik 
 
 Spotify maakt gebruik van zwart, wit en groen de precieze HEX codes die ze toepassen zijn:
