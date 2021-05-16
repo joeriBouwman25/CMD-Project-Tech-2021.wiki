@@ -1,3 +1,5 @@
+> 
+***
 # Competitor Analyse
 
 Zelf ga ik een matching applicatie maken maar wat bestaat er zoal al aan soortgelijke apps? De volgende apps heb ik bekeken:
@@ -29,9 +31,17 @@ Lexa is een datingsite voor hoger opgeleiden zoals ze het zelf stellen, het doel
 
 Fruitz is een matching applicatie waarbij je aan de hand van fruitsoorten kan aangeven waar je naar op zoek bent. Elke fruitsoort staat voor een ander soort relatie waarbij je zelf in de hand hebt in hoe verre de relatie fysiek wordt. Voor je gaat zoeken geef je aan welke vrucht jij bent, je hebt keuze uit de volgende vruchten:
 
+
+***
 🍒: je bent op zoek naar je wederhelft.
+***
+
 🍇: je bent meer op zoek naar iemand waar je gezellig een drankje kan doen en wie weet meer.
+***
+
 🍉: Friends with benefits
+***
+
 🍑: Een match om een avondje het bed mee in te duiken
 
 nadat je jouw vrucht hebt uitgekozen zal je alleen mensen tegen komen die dezelfde vrucht hebben gekozen, en werkt de applicatie verder volgens hetzelfde principe als tinder, je kan liken of disliken waarna er wel of niet een match volgt. wanneer er een match volgt kun je met je match chatten.
