@@ -15,7 +15,15 @@ tot nu toe zette ik een korte omschrijving van mijn veranderingen wanneer ik com
 * 📈: Nieuwe dependencies
 * 📉: Verwijderen van dependencies 
 * 📄: Nieuw document
-Aan de hand van de emoji's kan ik in een opslag zien welk deel van mijn project is aangepast, dit helpt mij zelf om het project overzichtelijk te houden en een duidelijk onderscheidt in verschillende commits te behouden.
+Aan de hand van de emoji's kan ik in een opslag zien welk deel van mijn project is aangepast, dit helpt mij zelf om het project 
+overzichtelijk te houden en een duidelijk onderscheidt in verschillende commits te behouden.
 
+## Manier van committen
+Wanneer in een aanpassing heb gedaan in mijn code, hoe klein ook commit ik deze met git zodat ik altijd op vorige versies van mijn code kan terugvallen, ik hanteer het mantra _commit early and often_. 
+ik commit volgens de volgende drie stappen vanuit mijn commandline:
+1. ```$ git add .``` // Hiermee zeg ik dat alle gedane veranderingen verzameld moeten worden
+2. ```$ git commit -m "message" //Hiermee zet git de commit klaar met een bericht waarin je omschrijft wat je hebt verandert 
+3. ```$ git push``` // wanneer je klaar bent met je werk voer je deze regel uit om alle commits naar github te pushen.
 
-wat ging er mis, hoe commit ik?
+## oeps
+Helaas gaat niet altijd alles goed in het project, zo besloot ik halverwege het project dat ik het prettig vond om mijn wiki lokaal aan te passen en deze net zoals mijn code via de commandline naar git te pushen. helaas voor mij was ik vergeten dat ik ook nog online wat aanpassingen in mijn wiki had gemaakt die ik vervolgens met mijn lokale wiki overschreef omdat ik de wiki niet opnieuw gecloned had. De pagina over teksteditors is dus helaas twee keer geschreven...
