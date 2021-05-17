@@ -25,5 +25,5 @@ ik commit volgens de volgende drie stappen vanuit mijn commandline:
 2. ```$ git commit -m "message" //Hiermee zet git de commit klaar met een bericht waarin je omschrijft wat je hebt verandert 
 3. ```$ git push``` // wanneer je klaar bent met je werk voer je deze regel uit om alle commits naar github te pushen.
 
-## oeps
+## Oeps
 Helaas gaat niet altijd alles goed in het project, zo besloot ik halverwege het project dat ik het prettig vond om mijn wiki lokaal aan te passen en deze net zoals mijn code via de commandline naar git te pushen. helaas voor mij was ik vergeten dat ik ook nog online wat aanpassingen in mijn wiki had gemaakt die ik vervolgens met mijn lokale wiki overschreef omdat ik de wiki niet opnieuw gecloned had. De pagina over teksteditors is dus helaas twee keer geschreven...
