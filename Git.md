@@ -16,3 +16,6 @@ tot nu toe zette ik een korte omschrijving van mijn veranderingen wanneer ik com
 * 📉: Verwijderen van dependencies 
 * 📄: Nieuw document
 Aan de hand van de emoji's kan ik in een opslag zien welk deel van mijn project is aangepast, dit helpt mij zelf om het project overzichtelijk te houden en een duidelijk onderscheidt in verschillende commits te behouden.
+
+
+wat ging er mis, hoe commit ik?
