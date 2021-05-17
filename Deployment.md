@@ -34,7 +34,7 @@ De app is nu werkbaar en gedeployed, het is nog steeds mogelijk om de app locaal
 1. ```$ git add .```
 2. ```$ git commit -m "message"```
 3. ```$ git push heroku main```
-4. ```$ git heroku open_naam_van_project
+4. ```$ git heroku open_naam_van_project```
 
 ## Resultaat
 
