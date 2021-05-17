@@ -38,3 +38,5 @@ in mijn settings file heb ik met de volgende regel aangegeven dat de linter elke
     }
 ```
 De eerste "editor.formatOnSave" staat op false zodat niet elke pagina wordt aangepast bij opslaan. De tweede "editor.formatOnSave" staat op true zodat alleen javascript pagina's worden aangepast
+
+vergelijkend onderzoek doen, waarom voor ESLint gekozen
