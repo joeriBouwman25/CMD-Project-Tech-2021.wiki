@@ -1,12 +1,9 @@
 # Job Stories & Requirement lists
 
-I wrote 5 job stories to get a better idea of my concept and what kind of feature i will be making. i made a requirement list for every job story.
 
 Ik heb 5 Job stories geschreven om een beter idee van mijn concept te krijgen en er achter te komen wat voor feature ik wil gaan uitwerken. Voor elke Job Story heb ik een requirement list opgesteld.
 
 **Job story 1**
-
-When I am looking for someone, I want to be able to find them based on the music I like, so that when i've got a match with a person we can make the same music.
 
 Wanneer ik een gebruiker zoek, wil ik de mogelijkheid hebben om deze te vinden op basis van de muziek die ik leuk vind, zodat wanneer ik een match heb met deze persoon we het over dezelfde muziek kunnen hebben.
 
