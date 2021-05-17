@@ -28,7 +28,7 @@ Nu de app is gedeployed zijn er nog een aantal stappen die je moet doorlopen om 
 Hierna dien je de app te scalen, de applicatie draait op _dyno's_ in mijn geval 1 die gratis is, de dyno's kunnen beter zijn van kwaliteit maar hier moet je dan voor betalen. om aan te geven dat je gebruik maakt van een dyno (je moet er tenminste 1 gebruiken) voer je de volgende code in ```$ heroku ps:scale web=1```.  Nu gaan we de variabelen definieren. Wanneer je gebruik maakt van gevoelige variabele zoals wachtwoorden dien je deze in een .env file te zetten, om bij deze variabele te komen met heroku dien je deze nogmaals te declareren. Met de volgende code in de command line kan je de benodigde variabele definieren ```$ heroku config:set naam van variabele in uppercase=waarde```
 Bij mij ging het op dit moment mis omdat mijn mongoDB connection string een typefout had en ik de collection naam van de mongoDB var niet tussen quotes had ingevoerd, dit kon ik wijzigen met ```$ heroku config:unset naam van variabele in uppercase```. Om te checken waar de errors zitten gebruik je ```$ heroku logs --tail```. om alle geconfigureerde variabele te bekijken voer je ```$ heroku config``` uit.
 
-#### locaal draaine
+#### lokaal draaien
 
 De app is nu werkbaar en gedeployed, het is nog steeds mogelijk om de app locaal te draaien, je gebruikt hier de volgende code voor ```$ heroku local web``` wanneer je wijzigingen hebt aangebracht moet je de app opnieuw deployen om deze wijzigingen door te voeren dus via de volgende stappen:
 1. ```$ git add .```
