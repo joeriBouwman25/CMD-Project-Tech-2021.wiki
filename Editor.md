@@ -7,9 +7,9 @@ Daarom werk ik met Visual Studio Code, het is gratis, ik voel me er comfortabel 
 
 #### Kleur
 
-Persoonlijk vind ik het nuttig om een kleuren schema te kunnen aanpassen in een code editor. Iedereen heeft een andere smaak in wat hij of zij prettig vind om naar te kijken. Sommige mensen vinden het prettig om met lichte kleuren te werken en sommige met donker. Ik zelf werk het liefst met een donkere achtergrond omdat dit fijner aanvoelt voor mijn ogen. Ook vind ik het prettig om duidelijke kleuren te zien die verschillende elementen in bijvoorbeeld javascript visueel kunnen onderscheiden. Op deze manier zorg ik dat mijn code editor een prettige omgeving voor mezelf is waarin ik beter overzicht kan houden over mijn code.  Zelf heb ik momenteel Darkula geïnstalleerd als theme.  Deze ziet er als volgt uit:
+Persoonlijk vind ik het nuttig om een kleuren schema te kunnen aanpassen in een code editor. Iedereen heeft een andere smaak in wat hij of zij prettig vind om naar te kijken. Sommige mensen vinden het prettig om met lichte kleuren te werken en sommige met donker. Ik zelf werk het liefst met een donkere achtergrond omdat dit fijner aanvoelt voor mijn ogen. Ook vind ik het prettig om duidelijke kleuren te zien die verschillende elementen in bijvoorbeeld javascript visueel kunnen onderscheiden. Op deze manier zorg ik dat mijn code editor een prettige omgeving voor mezelf is waarin ik beter overzicht kan houden over mijn code.  Zelf heb ik momenteel Night Owl geïnstalleerd als theme.  Deze ziet er als volgt uit:
 
-<img src="" width=300>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/screenshot%20vsc.png" width=700>
 
 #### Fonts
 
@@ -35,9 +35,9 @@ In VScode is het ook mogelijk om verschillende extensies te installeren, deze ex
 
 #### Code zonder extensie:
 
-<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/screenshot%20vsc.png" width=700>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/screenshot%20vsc.png" width=600>
 
 #### Code met Extensie
 
-<img src="" width=250>
+<img src="https://github.com/joeriBouwman25/CMD-Project-Tech-2021/blob/main/public/images/wiki/screenshot%20vsc.png" width=600>
 
