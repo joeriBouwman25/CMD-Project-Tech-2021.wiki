@@ -52,6 +52,8 @@ Enkele voorbeelden van websites die progressive enhancement toepassen zijn:
 
 Browse hiernaartoe in een verouderde browser of zet je javascript maar eens uit en je zal zien dat alles nog toegankelijk blijft voor een prettige gebruikers ervaring.
 
+Zelf wil ik progressive enhancement toepassen op de feature om audio af te spelen, wanneer je de css en javascript uit zet kan je de audio afspelen via het ```<audio></audio>``` html element. Wanneer je de CSS inschakelt zal dit element mooi gestyled worden. wanneer je de javascript inschakelt zal de audio vanuit de Spotify API ingeladen worden in plaats van dat deze lokaal wordt afgespeeld.
+
 Progressive enhancement is dus zo belangrijk omdat het openheid en stabiliteit creëert voor je gebruikers. Gebruikers die geen javascript willen gebruiken kunnen nog steeds gebruik maken van jouw website zonder hier hinder van te ondervinden. Wanneer je browser verouderd is zal de website nog steeds werken voor je browser ondanks in een minder verfijnde staat.
 
 Kortom elke laag is weg te halen maar je basis blijft duidelijk en stabiel zodat je website voor iedereen toegankelijk is.
