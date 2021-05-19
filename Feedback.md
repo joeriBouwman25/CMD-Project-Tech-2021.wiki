@@ -13,3 +13,5 @@ Na aanleiding van deze feedback heb ik mijn jobstories herschreven.
 " maak HiFi schetsen zodat je weet wat je moet gaan coderen, dit scheelt je veel tijd met experimenteren in code"
 
 Na aanleiding van deze feedback ben ik HiFi schetsen gaan maken van hoe mijn design er uit moet zien.
+
+MVC
