@@ -39,7 +39,22 @@ const Users = require('../models/users')
 ```
 Bij require doe ik eerst ```../``` in het path om uit de Controllers folder te gaan en vanaf daar naar Models te kunnen navigeren.
 
-Ik heb mijn code verder opgesplitst door gebruik te maken van een aparte routes file. Hierbij koppel ik de routes los van de functies die je anders binnen je route zou uitvoeren. in plaats van dat ik ```js app.get('/home', (res, req))``` gebruik, maak ik nu gebruik van ```js router.get('/home', controller.functie)``` hiermee verwijs ik naar de route die geladen moet worden en daarna naar de controller file met daarin een gedefinieerde functie. ook hier maak ik weer gebruik van export en require om te communiceren tussen de verschillende componenten. 
-hierbij is ```controller.functie``` gerequierd vanuit Controllers door middel van ```js const controller = require('../controllers.userController')``` en wordt er in de controller file de functie geëxporteerd doormiddel van ```js Module.exports = { functie }```
+Ik heb mijn code verder opgesplitst door gebruik te maken van een aparte routes file. Hierbij koppel ik de routes los van de functies die je anders binnen je route zou uitvoeren. in plaats van dat ik 
+```js 
+app.get('/home', (res, req))
+``` 
+gebruik, maak ik nu gebruik van 
+```js 
+router.get('/home', controller.functie)
+``` 
+hiermee verwijs ik naar de route die geladen moet worden en daarna naar de controller file met daarin een gedefinieerde functie. ook hier maak ik weer gebruik van export en require om te communiceren tussen de verschillende componenten. 
+hierbij is ```controller.functie``` gerequierd vanuit Controllers door middel van 
+```js 
+const controller = require('../controllers.userController')
+``` 
+en wordt er in de controller file de functie geëxporteerd doormiddel van 
+```js 
+Module.exports = { functie }
+```
 
 Op deze manier is mijn code dus in verschillende componenten opgedeeld aan de hand van het MVC model, het helpt mij om het overzichtelijker te maken en sneller te kunnen zien waar bugs of errors zitten.
