@@ -20,6 +20,7 @@
 * [Deployment](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Deployment)
 ## Server-side
 * [Templating engine](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Templating)
+* [Code Structure](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Code-Structure)
 * [Database structure](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Database)
 ## Client-side
 * [JavaScript concepts](https://github.com/joeriBouwman25/CMD-Project-Tech-2021/wiki/Javascript)
