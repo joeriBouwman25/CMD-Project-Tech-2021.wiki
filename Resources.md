@@ -27,6 +27,8 @@ Ram, P. (2019, 29 augustus). *A simple guide to help you understand closures in
 
 Tacke, A. (2020, 23 september). *Using MongoDB Atlas on Heroku*. Www.Developer.Mongodb.Com. https://developer.mongodb.com/how-to/use-atlas-on-heroku/
 
+The Net Ninja. (2020, 26 juni). *Node.js Crash Course Tutorial #11 - Express Router & MVC* [Video]. YouTube. https://www.youtube.com/watch?v=zW_tZR0Ir3Q&t=1083s
+
 *Tinder | Dating, Vriendschappen & Nieuwe ontmoetingen*. (z.d.). Tinder. Geraadpleegd op 13 april 2021, van https://tinder.com/nl
 
 *Vind de mensen terug die je tegenkomt*. (z.d.). Happn. Geraadpleegd op 14 april 2021, van https://www.happn.com/nl/
