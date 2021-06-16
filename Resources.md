@@ -1,9 +1,9 @@
 # Bronnen
 
 
-BVictorB. (2020, 4 juni). *BVictorB/cmd-dating-app*. GitHub. https://github.com/BVictorB/cmd-dating-app
+*BVictorB. (2020, 4 juni). *BVictorB/cmd-dating-app*. GitHub. https://github.com/BVictorB/cmd-dating-app
 
-Cameron, B. (2019, 13 april). *4 Templating Systems to Write Quicker, Cleaner HTML*. Medium. https://medium.com/@bretcameron/so-you-think-you-know-html-7813c03f8ff6
+*Cameron, B. (2019, 13 april). *4 Templating Systems to Write Quicker, Cleaner HTML*. Medium. https://medium.com/@bretcameron/so-you-think-you-know-html-7813c03f8ff6
 
 *Datingsite | Schrijf je gratis in en bekijk profielen van singles op Lexa*. (z.d.). Dating met Lexa. Geraadpleegd op 13 april 2021, van https://www.lexa.nl
 
